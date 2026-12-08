@@ -69,8 +69,7 @@ command run. Reviews follow `.agents/skills/review-guidelines/SKILL.md`.
   it.
 - **The merge.** `calma-reviewer` reviews every pull request. Merge by the team
   rules' merge rule, and never without `calma-reviewer`'s `APPROVE` at the
-  current head and Joan's go (for this pull request or an approved step that
-  covers it, S4).
+  current head.
 - **The release.** There are no tags and no package registry. The default
   branch is the release: `omarchy plugin add` clones it, `sudo ./install.sh`
   installs or upgrades from a checkout, and the landing site in `site/` deploys
