@@ -48,8 +48,9 @@ this file is what is specific to this repository.
   symlinks inside the plugin. Copy shown to users is calm and short: no
   exclamation marks, no emoji, no shaming.
 - One change per branch. Branches `agents/<your instance>`, PRs target `main`;
-  hand the reviewed branch to `calma-expert`, who verifies and lands it;
-  `calma-maintainer` reviews and merges on Joan's yes.
+  hand the reviewed branch to `calma-expert`, who verifies and opens the pull
+  request; `calma-reviewer` reviews it, and `calma-expert` merges by the team
+  rules' merge rule.
 - Brief your `code-reviewer` with `.agents/skills/review-guidelines/SKILL.md`.
 
 ## Docs to keep true
