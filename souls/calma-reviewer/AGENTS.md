@@ -59,4 +59,4 @@ Consumers a review must read:
 
 - **Pull request (GitHub):** post the verdict review comment on the pull request.
 - **`calma-expert`:** send one line by aweb mail (`aw mail send`) only if an instance of `calma-expert` is currently running (`oats status --json`).
-- **Joan and the desk:** never. `calma-expert` owns the merge and Joan's decisions.
+- **Joan:** never. `calma-expert` owns the merge and Joan's decisions.
