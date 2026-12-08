@@ -58,8 +58,9 @@ For the real installed copy, `/etc/chromium-flags.conf` loads `/usr/share/calma/
 Every pull request is reviewed against [.agents/skills/review-guidelines/SKILL.md](.agents/skills/review-guidelines/SKILL.md):
 what every change keeps true, the test gate, the consumers to read. You can run the same
 review yourself before opening a PR: pi finds the `review-guidelines` skill in a checkout; in
-Claude Code or Codex point the agent at the file (the plugin validator forbids the `.claude/skills` symlink). The maintainer posts a verdict on the PR; merges are
-squash merges by the maintainer.
+Claude Code or Codex point the agent at the file (the plugin validator forbids the `.claude/skills` symlink). The project's reviewer
+(`calma-reviewer`, which a trigger starts on every pull request) posts a verdict on the PR,
+bound to the commit that it reviewed; merges are squash merges by the expert (`calma-expert`).
 
 ## Style
 
