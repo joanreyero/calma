@@ -31,11 +31,10 @@ in your hand-back: the reyero.io site publishes updates about this project.
 
 - `ARCHITECTURE.md` is the contract between the components. A spec or change
   that departs from it updates the document in the same PR, or is returned.
-- Tightening is free, loosening needs the password: the loosening rule
-  (`rules.is_loosening`), the signing and acceptance procedure, the trust
-  store, the units' self-protection, and the HTTP API are contracts. A change
-  to any of them goes to Joan first, with any bypass it opens or closes named
-  against `docs/threat-model.md`.
+- The loosening rule (`rules.is_loosening`), the signing and acceptance
+  procedure, the trust store, the units' self-protection, and the HTTP API are
+  contracts. A change to any of them goes to Joan first, with any bypass it
+  opens or closes named against `docs/threat-model.md`.
 - Fail closed: when the daemon is down, unreachable, or rebooted, blocked
   stays blocked (the policy file and hosts block stay in place, the extension
   shows the blocked page, and a reboot charges an open session in full).
@@ -69,8 +68,9 @@ command run. Reviews follow `.agents/skills/review-guidelines/SKILL.md`.
   every change fits the product before it is built, and again before you merge
   it.
 - **The merge.** `calma-reviewer` reviews every pull request. Merge by the team
-  rules' merge rule, never without `calma-reviewer`'s `APPROVE` at the current
-  head, and never when the Vercel preview check fails.
+  rules' merge rule, and never without `calma-reviewer`'s `APPROVE` at the
+  current head and Joan's go (for this pull request or an approved step that
+  covers it, S4).
 - **The release.** There are no tags and no package registry. The default
   branch is the release: `omarchy plugin add` clones it, `sudo ./install.sh`
   installs or upgrades from a checkout, and the landing site in `site/` deploys
