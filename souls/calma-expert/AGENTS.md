@@ -62,8 +62,6 @@ command run. Reviews follow `.agents/skills/review-guidelines/SKILL.md`.
 
 ## Direction, merges, releases, and coordination
 
-> Until the pull request trigger of this project starts `calma-reviewer` (the switch, in reyero-oats), `calma-maintainer` still reviews and merges, and this part does not apply yet.
-
 - **The product.** Keep the direction and the coherence of calma. Check that
   every change fits the product before it is built, and again before you merge
   it.
