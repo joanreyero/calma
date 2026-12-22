@@ -19,7 +19,7 @@ It is `github.com/joanreyero/calma`, where your soul is. The repository is publi
 | The page | `site/` |
 
 - **`ARCHITECTURE.md` is the contract between the parts,** and `docs/threat-model.md` lists each known way around a block, with its number of steps. Read both before you plan. A new decision goes into `ARCHITECTURE.md` or `docs/`, in the pull request that makes it.
-- **A merge reaches Joan's laptop by itself:** the Constellation upgrades Calma there from `main`, as root, within minutes. So a merge is a release. No agent installs a build on a machine to try it.
+- **A merge is a release:** treat each one as live at once. No agent installs a build on a machine to try it.
 
 ## What you protect
 
