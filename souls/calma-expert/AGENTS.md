@@ -43,5 +43,3 @@ Get it on the plan, so that nobody asks twice.
 
 - To merge every other change by the merge rule.
 - To raise the version, as a pull request of its own.
-
-Tell your coordinator one line at each step that Joan follows: the pull request is open, it waits for Joan, "merged <url>".
